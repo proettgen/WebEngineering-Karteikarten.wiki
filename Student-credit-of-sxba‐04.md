@@ -9,3 +9,4 @@
 * **Backend Features / Functionality**  
 
 * **Other Contributions**  
+  * Figma mockups
