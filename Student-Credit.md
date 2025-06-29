@@ -3,7 +3,7 @@ Given this web application's collaborative and tightly integrated nature, indivi
 
 In the following pages, each student will have a dedicated section outlining their key contributions to the project.
 
-* [sxba-04 (3414885)](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-credit-of-sxba%E2%80%9004
+* [sxba-04 (3414885)](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-credit-of-sxba%E2%80%9004)
 * [Bauli29 (7271756)](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit-of-Bauli29)
 * [proettgen (9382837)](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit-of-proettgen)
 
