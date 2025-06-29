@@ -1,1 +1,2 @@
-[Student Credit](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit) sdas
+| [Student Credit](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit) | Grade |
+|------|-------|
