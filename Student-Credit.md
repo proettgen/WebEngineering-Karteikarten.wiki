@@ -1,4 +1,4 @@
-Project Contributions Overview
+### Disclaimer
 Given this web application's collaborative and tightly integrated nature, individual contributions are often intertwined and not always clearly separable. Successful development required continuous cooperation, mutual support, and shared responsibility across all team members. Nonetheless, we aim to highlight the areas of the project that can be primarily attributed to individual students.
 
 In the following pages, each student will have a dedicated section outlining their key contributions to the project.
