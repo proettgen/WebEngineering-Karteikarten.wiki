@@ -21,5 +21,6 @@
 * **Backend Features / Functionality**  
 
 * **Other Contributions**  
-  * Set up GitHub repository and GitHub Pages
-  * Frontend folder structure
+  * Set up a GitHub repository and GitHub Pages
+  * Initialize frontend Template and folder structure
+  * Setup ES-Lint
