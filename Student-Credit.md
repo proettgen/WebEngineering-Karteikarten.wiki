@@ -11,6 +11,7 @@ In the following pages, each student will have a dedicated section outlining the
 
 ***
 
+### Structure
 Each page will be structured as follows:
 
 * **Frontend Components**  
