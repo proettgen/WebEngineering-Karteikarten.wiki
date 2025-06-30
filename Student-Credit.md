@@ -1,7 +1,7 @@
 ### Disclaimer
-Given this web application's collaborative and tightly integrated nature, individual contributions are often intertwined and not always clearly separable. Successful development required continuous cooperation, mutual support, and shared responsibility across all team members. Nonetheless, we aim to highlight the areas of the project that can be primarily attributed to individual students.
+This project was developed through close collaboration and teamwork, with many contributions overlapping and evolving together. While much of the work was shared, we've done our best to outline the main areas where individual students took the lead or made key contributions.
 
-In the following pages, each student will have a dedicated section outlining their key contributions to the project.
+The following sections provide a brief overview of each student’s primary responsibilities and work on the project.
 
 * [sxba-04 (3414885)](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-credit-of-sxba%E2%80%9004)
 * [Bauli29 (7271756)](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit-of-Bauli29)
