@@ -1,0 +1,1 @@
+https://petstore.swagger.io/?url=https://web-engineering-karteikarten.vercel.app/api/api-docs/swagger.json#/
