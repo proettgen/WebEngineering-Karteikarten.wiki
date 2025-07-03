@@ -7,7 +7,7 @@
 
 ### Contributions 
 * **Frontend Components**  
-  * Aside
+  * Aside (first Idea and Code of proettgen, now mostly overwritten)
   * Card
   * CardForm
   * CardList
@@ -18,7 +18,7 @@
   * Notification
   * CardManager
   * CardManagerTemplate
-  * cardAndFolderService
+  * cardAndFolderService (former apiService)
   * storageService (now obsolet)
   * database
 
