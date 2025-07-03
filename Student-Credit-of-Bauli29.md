@@ -4,10 +4,41 @@
 
 ***
 
+
 ### Contributions 
 * **Frontend Components**  
+  * Aside
+  * Card
+  * CardForm
+  * CardList
+  * Folder
+  * FolderForm
+  * FolderList
+  * Modal
+  * Notification
+  * CardManager
+  * CardManagerTemplate
+  * cardAndFolderService
+  * storageService (now obsolet)
+  * database
 
 * **Backend Features / Functionality**  
+  * scripts
+  * cardController
+  * folderController
+  * cardRoute
+  * folderRoute
+  * cardService
+  * folderService
+  * cardTypes
+  * folderTypes
+  * cardValidation
+  * folderValidation
+  * common.ts
+  * pagination
+  * tests
 
-* **Other Contributions** 
-  * Figma mockups 
+* **Other Contributions**  
+  * Set up Vercel Backend
+  * Set up and Initialize Neon DB
+  * Set up Swagger Api Docs
