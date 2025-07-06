@@ -26,5 +26,5 @@
 
 * **Other Contributions**  
   * Set up a GitHub repository and GitHub Pages
-  * Initialize frontend Template and folder structure
+  * Set up frontend Template and folder structure
   * Setup ES-Lint
