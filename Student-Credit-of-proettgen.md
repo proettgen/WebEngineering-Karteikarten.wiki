@@ -19,6 +19,8 @@
   * useAuthForm (hook)
 
 * **Backend Features / Functionality**  
+  * All Auth-related Features
+  * Auth middleware
 
 * **Other Contributions**  
   * Set up a GitHub repository and GitHub Pages
