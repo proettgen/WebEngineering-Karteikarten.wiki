@@ -9,6 +9,7 @@
   * AuthFormInput
   * Headline
   * Icon
+  * SortButton
   * NavigationBar
   * Footer
   * Header
@@ -19,6 +20,7 @@
   * useAuthForm (hook)
 
 * **Backend Features / Functionality**  
+  * Drizzle integration
   * All Auth-related Features
   * Auth middleware
 
