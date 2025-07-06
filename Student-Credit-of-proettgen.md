@@ -21,7 +21,7 @@
 
 * **Backend Features / Functionality**  
   * Drizzle integration
-  * All Auth-related Features
+  * All auth-related Features
   * Auth middleware
 
 * **Other Contributions**  
