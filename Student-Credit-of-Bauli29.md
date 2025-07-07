@@ -43,3 +43,5 @@
   * Set up and Initialize Neon DB
   * Set up Swagger Api Docs
   * Figma Mockups
+
+* **Vertical Slice CRUD operations Folder/Cards**
