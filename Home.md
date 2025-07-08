@@ -5,11 +5,12 @@ Welcome to the project wiki. This is the central hub for all documentation.
 ---
 
 ## Setup & Installation
-- Development Environment Setup
+- [Development Environment Setup](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Development-Environment-Setup)
 
-## Project Structure
+## Project Structure & API
 - [Code Architecture Overview](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Code-Architecture-Overview)
-- Used Libraries and Frameworks
+- [Libraries and Frameworks](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Libraries-and-Frameworks)
+- [Backend Api Documentation](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Backend-Api-Documentation)
 
 ## UI / UX & Design
 - Design Principles
@@ -17,11 +18,10 @@ Welcome to the project wiki. This is the central hub for all documentation.
 
 ## Feature Documentation (Function Ownership)
 Each team member implemented a complete feature:
-- [Authentification](link insert)
-- [Card and Folder Management](insert link)
-- [Learingmode](inser link)
-- [Analytics](insert link)
+- [Authentification](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Authentification)
+- [Card and Folder Management](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Card-and-Folder-Management)
+- [Learningmode](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Learningmode)
+- [Analytics](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Analytics)
 
-## Integration & Decisions
-- Feature Integration
-- Development Decisions
+For detailed information about feature ownership and to see which student developed each feature, please visit our [Student Credit page](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit).
+

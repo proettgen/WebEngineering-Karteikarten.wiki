@@ -7,7 +7,7 @@
 
 ### Contributions 
 * **Frontend Components**  
-  * Aside (first Idea and Code of proettgen, now mostly overwritten)
+  * Aside
   * Card
   * CardForm
   * CardList
@@ -45,3 +45,9 @@
   * Set up and Initialize Neon DB
   * Set up Swagger Api Docs
   * Figma Mockups
+
+***
+
+### Documentation of the Personal Feature
+
+- [Card and Folder Management](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Card-and-Folder-Management)

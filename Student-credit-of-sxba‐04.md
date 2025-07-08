@@ -10,3 +10,10 @@
 
 * **Other Contributions**  
   * Figma mockups
+
+***
+
+### Documentation of the Personal Feature
+
+- [Learningmode](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Learningmode)
+- [Analytics](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Analytics)
