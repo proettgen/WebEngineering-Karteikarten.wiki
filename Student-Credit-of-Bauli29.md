@@ -46,7 +46,6 @@
   * Set up Swagger Api Docs
   * Figma Mockups
 
-* **Vertical Slice CRUD operations Folder/Cards**
 # CRUD Operations for Cards and Folders
 
 ## 1. Function Description
