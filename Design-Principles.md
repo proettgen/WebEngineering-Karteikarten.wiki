@@ -1,5 +1,3 @@
-# Design Principles
-
 ## Introduction
 
 Our Flash Card Buddy application represents a sophisticated implementation of modern web design principles, specifically tailored for desktop users who require an efficient and intuitive learning platform. The application's design philosophy centers around creating a distraction-free environment that promotes focused learning while maintaining visual appeal and usability.
