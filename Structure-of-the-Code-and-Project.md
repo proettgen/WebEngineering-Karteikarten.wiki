@@ -1,0 +1,214 @@
+### Structure
+
+Each page will be structured as follows:
+
+#### **Frontend Components**
+Distinct and identifiable components following the Atomic Design structure:
+
+```
+src/components/
+├── atoms/          # Basic building blocks
+│   ├── Button/
+│   │   ├── index.tsx
+│   │   ├── styles.ts
+│   │   └── types.ts
+│   ├── Input/
+│   └── Icon/
+├── molecules/      # Combinations of atoms
+│   ├── Folder/
+│   ├── Card/
+│   └── NavigationBar/
+├── organisms/      # Complex components
+│   ├── CardManager/
+│   ├── Header/
+│   └── LearningMode/
+└── templates/      # Page layouts
+    ├── LoginTemplate/
+    └── HomeTemplate/
+```
+
+**Component Separation Benefits**
+
+**index.tsx - Component Logic**
+- **Single Responsibility:** Only handles React logic
+- **Clean Imports:** Other files import from single source
+- **Testability:** Easy to mock styles and types
+- **Readability:** Logic is not cluttered with styling
+
+**styles.ts - Styling Logic**
+- **Reusability:** Styles can be imported independently
+- **Theme Integration:** Easy to connect to design system
+- **Performance:** Styled-components optimization
+- **Maintainability:** Styling changes don't affect component logic
+
+**types.ts - Type Definitions**
+- **Type Safety:** Comprehensive TypeScript coverage
+- **Documentation:** Types serve as component documentation
+- **Reusability:** Types can be extended/composed
+
+**Styled Components Advantages**
+- Dynamic Styling Based on Props
+- Theme Integration
+
+This structure provides:
+- **Scalability:** Easy to add new components
+- **Maintainability:** Clear component boundaries
+- **Testability:** Each layer can be tested independently
+- **Reusability:** Components can be composed flexibly
+- **Type Safety:** Full TypeScript coverage
+
+---
+
+#### **Backend Features / Functionality**
+Server-side logic, endpoints, services, and database interactions.
+
+**Overall Structure Philosophy**
+
+The backend follows a layered architecture with clear separation of concerns, ensuring maintainability, testability, and scalability:  
+Request → Routes → Controllers → Services → Data Layer
+
+**Core Components Breakdown**
+
+1. **Express Application Structure:**
+
+```ts
+// CORS middleware - MUST be before other routes
+app.use((req, res, next) => {
+  res.header("Access-Control-Allow-Origin", "*");
+  res.header("Access-Control-Allow-Methods", "GET, POST, PUT, DELETE, OPTIONS");
+  res.header("Access-Control-Allow-Headers", "Content-Type, Authorization");
+  // ...
+});
+
+// API routes
+app.use("/api/folders", folderRoutes);
+app.use("/api/cards", cardRoutes);
+app.use("/api/auth", authRoutes);
+```
+
+**Why This Structure Works**
+- **Middleware Ordering:** CORS is applied first
+- **Route Separation:** Each domain (cards, folders, auth) has its own route module
+- **Centralized Error Handling**
+- **Vercel Compatibility:** Serverless-friendly
+
+2. **Layered Architecture Pattern:**
+
+```
+┌─────────────────┐
+│   Routes        │ ← HTTP request handling, route definitions
+├─────────────────┤
+│   Controllers   │ ← Input validation, response formatting
+├─────────────────┤
+│   Services      │ ← Business logic, data manipulation
+├─────────────────┤
+│   Data Layer    │ ← File system operations, data persistence
+└─────────────────┘
+```
+
+**Benefits**
+- **Single Responsibility**
+- **Testability**
+- **Maintainability**
+- **Scalability**
+
+3. **Route Organization:**
+
+```ts
+// cardRoutes.ts
+router.get('/', cardController.getAllCards);           // GET /api/cards
+router.post('/', cardController.createCard);           // POST /api/cards
+router.get('/:id', cardController.getCard);            // GET /api/cards/:id
+router.put('/:id', cardController.updateCard);         // PUT /api/cards/:id
+router.delete('/:id', cardController.deleteCard);      // DELETE /api/cards/:id
+```
+
+**Why This Works**
+- **RESTful Design**
+- **Predictable URLs**
+- **Modular Structure**
+- **Middleware Integration**
+
+4. **Controller Pattern:**
+
+```ts
+export const createCard = async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    const parsed = cardSchema.parse(req.body);
+
+    const folderExists = await folderService.folderExists(parsed.folderId);
+    if (!folderExists) {
+      throw new AppError(\`Folder with ID \${parsed.folderId} does not exist.\`, 400);
+    }
+
+    const card = await cardService.createCard(parsed);
+
+    res.status(201).json({
+      status: 'success',
+      data: { card }
+    });
+  } catch (error) {
+    next(error);
+  }
+};
+```
+
+**Controller Responsibilities**
+- **Input Validation**
+- **HTTP Concerns**
+- **Error Handling**
+- **Business Logic Coordination**
+
+5. **Service Layer Pattern:**
+
+```ts
+export const cardService = {
+  async createCard(cardData: CardInput): Promise<Card> {
+    const card: Card = {
+      id: uuidv4(),
+      ...cardData,
+      createdAt: new Date().toISOString(),
+      currentLearningLevel: cardData.currentLearningLevel ?? 0,
+      tags: cardData.tags ?? null
+    };
+
+    const cards = await this.getAllCards();
+    cards.push(card);
+    await this.saveCards(cards);
+
+    return card;
+  }
+};
+```
+
+**Service Responsibilities**
+- Business Logic
+- Data Transformation
+- Validation
+- Data Persistence
+
+6. **Type Safety with TypeScript:**
+
+```ts
+// types/cardTypes.ts
+export type CardInput = z.infer<typeof cardSchema>;
+export type CardUpdateInput = z.infer<typeof cardUpdateSchema>;
+export type CardFilter = z.infer<typeof cardFilterSchema>;
+
+// Single source of truth from Zod schemas
+export const cardSchema = z.object({
+  title: z.string().min(1).max(200),
+  question: z.string().min(1).max(2000),
+  answer: z.string().min(1).max(2000),
+  folderId: z.string().uuid(),
+  // ...
+});
+```
+
+**Why This Approach**
+- **Type Inference**
+- **Single Source of Truth**
+- **Compile-time Safety**
+- **Runtime Validation**
+
+---
