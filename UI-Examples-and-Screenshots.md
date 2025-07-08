@@ -1,5 +1,3 @@
-# UI Examples and Screenshots
-
 ## Overview
 
 This section presents detailed analysis of our application's user interface through two primary examples: the Cards and Folders management interface and the Profile management system. These examples demonstrate the practical application of design principles discussed in the previous section.
