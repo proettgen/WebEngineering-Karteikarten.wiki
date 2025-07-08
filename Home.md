@@ -1,8 +1,27 @@
-Welcome to the WebEngineering-Karteikarten wiki!
+# Project Documentation Overview
 
-Here will be documentation for
-* usage
-* development
-* student credit
+Welcome to the project wiki. This is the central hub for all documentation.
 
-of our flashcard project
+---
+
+## Setup & Installation
+- Development Environment Setup
+
+## Project Structure
+- [Code Architecture Overview](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Code-Architecture-Overview)
+- Used Libraries and Frameworks
+
+## UI / UX & Design
+- Design Principles
+- UI Examples and Screenshots
+
+## Feature Documentation (Function Ownership)
+Each team member implemented a complete feature:
+- [Authentification](link insert)
+- [Card and Folder Management](insert link)
+- [Learingmode](inser link)
+- [Analytics](insert link)
+
+## Integration & Decisions
+- Feature Integration
+- Development Decisions
