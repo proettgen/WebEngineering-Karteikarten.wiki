@@ -7,10 +7,11 @@ This section presents detailed analysis of our application's user interface thro
 ## Example 1: Cards and Folders Interface
 
 ### Light Mode Implementation
-*[Screenshot Placeholder: Cards interface in light mode showing sidebar navigation, folder structure, and flashcard grid]*
+![Cards interface in light mode showing sidebar navigation, folder structure, and flashcard grid
+](https://github.com/user-attachments/assets/19e5dfc0-53cc-432f-9625-d19e56c34ea3)
 
 ### Dark Mode Implementation
-*[Screenshot Placeholder: Cards interface in dark mode showing the same layout with dark theme colors]*
+![Cards interface in dark mode showing the same layout with dark theme colors](https://github.com/user-attachments/assets/d139274a-e56a-4bcb-953c-254830ac119d)
 
 ### Design Analysis
 
@@ -44,10 +45,13 @@ While desktop-focused, the interface includes responsive considerations:
 ## Example 2: Profile Management Interface
 
 ### Light Mode Implementation
-*[Screenshot Placeholder: Profile view in light mode showing user information and edit options]*
+![Profile view in dark mode with light theme styling](https://github.com/user-attachments/assets/c0965183-85ba-4175-aaad-257c9a1beb66)
+
 
 ### Dark Mode Implementation
-*[Screenshot Placeholder: Profile view in dark mode with dark theme styling]*
+![Profile view in dark mode showing user information and edit options](https://github.com/user-attachments/assets/4a631b6d-5d2a-4bfb-816d-15e5deaa4d4c)
+
+
 
 ### Design Analysis
 
