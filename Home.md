@@ -13,12 +13,12 @@ Welcome to the project wiki. This is the central hub for all documentation.
 - [Backend Api Documentation](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Backend-Api-Documentation)
 
 ## UI / UX & Design
-- Design Principles
-- UI Examples and Screenshots
+- [Design Principles](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Design-Principles)
+- [UI Examples and Screenshots](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/UI-Examples-and-Screenshots)
 
 ## Feature Documentation (Function Ownership)
 Each team member implemented a complete feature:
-- [Authentification](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Authentification)
+- [Authentication](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Authentication)
 - [Card and Folder Management](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Card-and-Folder-Management)
 - [Learningmode](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Learningmode)
 - [Analytics](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Analytics)

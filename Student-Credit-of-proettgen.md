@@ -38,4 +38,4 @@
 
 ### Documentation of the Personal Feature
 
-- [Authentification](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Authentification)
+- [Authentication](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Authentication)

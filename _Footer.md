@@ -1,2 +1,4 @@
-| [Home](https://github.com/proettgen/WebEngineering-Karteikarten/wiki) | [Student Credit](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit) |
-|------|-------|
+| **Quick Links** | **Documentation** | **Features** | **Team** |
+|------------------|-------------------|--------------|----------|
+| [Home](https://github.com/proettgen/WebEngineering-Karteikarten/wiki) | [API Docs](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Backend-Api-Documentation) | [Authentication](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Authentication) | [Student Credit](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Student-Credit) |
+| [Setup Guide](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Development-Environment-Setup) | [Architecture](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Code-Architecture-Overview) | [Card Management](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Card-and-Folder-Management) | [Analytics](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Analytics) |
