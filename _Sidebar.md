@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Backend Api Documentation](Backend-Api-Documentation)
 - [Student Credit](Student-Credit)
-  - [Bauli29](Student-Credit-Bauli29)
+  - [Bauli29](Student-Credit-of-Bauli29)
     - [Documentation of Individual Contribution: CRUD Operations for Cards and Folders](Documentation-of-Individual-Contribution:-CRUD-Operations-for-Cards-and-Folders)
   - [proettgen](Student-Credit-of-proettgen)
   - [sxba-04](Student-credit-of-sxba-04)
