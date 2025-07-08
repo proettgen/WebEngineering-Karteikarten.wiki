@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Backend Api Documentation](Backend-Api-Documentation)
+- [Structure of the Code and Project](Structure-of-the-Code-and-Project)
 - [Student Credit](Student-Credit)
   - [Bauli29](Student-Credit-of-Bauli29)
     - [Documentation of Individual Contribution: CRUD Operations for Cards and Folders](https://github.com/proettgen/WebEngineering-Karteikarten/wiki/Documentation-of-Individual-Contribution:-CRUD-Operations-for-Cards-and-Folders)
