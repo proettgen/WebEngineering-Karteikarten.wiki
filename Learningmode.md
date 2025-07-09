@@ -1,8 +1,8 @@
-# Documentation of Individual Contribution: Learning Mode & Spaced Repetition System (End-to-End)
+# Documentation of Individual Contribution: Learning Mode & Box-Based Learning System (End-to-End)
 
 ## Overview
 
-This documentation describes the implementation of the **Learning Mode** and **Spaced Repetition System** feature, realized end-to-end across **frontend**, **backend**, and **database**. The feature enables users to study flashcards using proven learning methodologies with intelligent card sequencing, progress tracking, and performance-based difficulty adjustments. The documentation covers the architecture, main components, UI/UX design decisions, and the communication between frontend and backend, as well as the connection to the database.
+This documentation describes the implementation of the **Learning Mode** and **Box-Based Learning System** feature, realized end-to-end across **frontend**, **backend**, and **database**. The feature enables users to study flashcards using a progressive box system with intelligent card sequencing, progress tracking, and performance-based difficulty progression. **Note: This system does NOT implement spaced repetition with time-based scheduling, but rather a box-based progression system with no repetition logic within sessions.** The documentation covers the architecture, main components, UI/UX design decisions, and the communication between frontend and backend, as well as the connection to the database.
 
 ---
 
@@ -88,9 +88,9 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 ### Services
 
 #### Card Service (`src/services/cardService.ts`)
-- **Business Logic**: Core learning algorithms and card progression logic
+- **Business Logic**: Core box-based learning algorithms and card progression logic
 - **Card Management**: Handles card retrieval, filtering, and learning level updates
-- **Data Validation**: Ensures data integrity for all learning operations
+- **Box Progression**: Manages card movement between boxes based on user performance (immediate progression, no time-based scheduling)
 - **Folder Integration**: Manages card-folder relationships for learning sessions
 
 ### Validation & Types
@@ -127,15 +127,20 @@ The learning system uses a **relational database** (PostgreSQL) accessed via **D
 
 ## Key Learning Features
 
-### Spaced Repetition Algorithm
-- **Intelligent Scheduling**: Cards appear based on previous performance and time intervals
-- **Difficulty Adjustment**: Card difficulty adapts based on user success rate
-- **Long-term Retention**: Optimizes review timing for maximum memory retention
+## Key Learning Features
+
+### Box-Based Learning System
+- **Progressive Difficulty**: Cards advance through boxes 0-4 based on user performance
+- **Immediate Feedback**: Cards move to next box on correct answer, stay/move back on incorrect
+- **Mastery Tracking**: Box 4 represents mastered cards (invisible to user)
+- **Session-Based Learning**: Complete focus on one box at a time for optimal concentration
+- **No Repetition Logic**: Cards appear only once per session, ensuring focused practice without repetition
 
 ### Smart Card Selection
 - **No Repetition Logic**: Ensures each card appears only once per session
-- **Balanced Distribution**: Distributes cards evenly across difficulty levels
-- **Progress-Based Selection**: Prioritizes cards needing review
+- **Box-Specific Sessions**: Users learn from one difficulty level (box) at a time
+- **Session Completion**: Clear end point when all cards in a box are completed
+- **Random Selection**: Cards are selected randomly within each session to prevent predictable patterns
 
 ### User Experience Optimizations
 - **Instant Feedback**: Immediate visual feedback for all user actions
@@ -190,6 +195,6 @@ The learning system uses a **relational database** (PostgreSQL) accessed via **D
 
 ## Summary
 
-This feature demonstrates a **complete, intelligent, and user-friendly** implementation of a **spaced repetition learning system**, covering all layers from sophisticated frontend UI with smooth animations to robust backend logic and comprehensive database integration. The implementation includes advanced features like **smart card selection**, **optimistic UI updates**, **comprehensive progress tracking**, and **responsive design**. All code was written and integrated by **myself**, following best practices for **performance**, **accessibility**, **maintainability**, and **user experience** in modern web development.
+This feature demonstrates a **complete, intelligent, and user-friendly** implementation of a **box-based learning system**, covering all layers from sophisticated frontend UI with smooth animations to robust backend logic and comprehensive database integration. The implementation includes advanced features like **smart card selection**, **optimistic UI updates**, **comprehensive progress tracking**, and **responsive design**. **Important Note: This system implements a box-based progression model WITHOUT spaced repetition scheduling - cards progress immediately between boxes based on performance, with no time-based review intervals.** All code was written and integrated by **myself**, following best practices for **performance**, **accessibility**, **maintainability**, and **user experience** in modern web development.
 
-The learning system successfully combines proven educational methodologies with modern web technologies to create an engaging and effective learning experience that adapts to individual user progress and maximizes long-term knowledge retention.
+The learning system successfully combines proven box-based educational methodologies with modern web technologies to create an engaging and effective learning experience that adapts to individual user progress through immediate performance-based box progression.
