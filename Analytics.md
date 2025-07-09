@@ -35,8 +35,7 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
   - Handles form state management with real-time field updates
   - Provides clear user feedback for save/cancel operations
 - **Advanced Features**:
-  - **Smart Time Input**: Separate fields for hours (0-99,999), minutes (0-59), seconds (0-59)
-  - **Live Conversion**: Real-time conversion between time components and total seconds
+  - **Smart Time Input**: Separate fields for hours (0+, minutes (0-59), seconds (0-59)
   - **Input Validation**: Client-side validation with appropriate limits and error handling
   - **User Experience**: Disabled states, loading indicators, and clear action buttons
 
