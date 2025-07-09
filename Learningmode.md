@@ -35,7 +35,6 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
   - Provides user feedback through button states and hints
   - Handles learning session completion
 - **Advanced Features**:
-  - **Smart Card Selection**: Ensures no card appears twice in a session through `selectDifferentCard` algorithm
   - **Optimistic UI**: Immediate card transitions without waiting for backend confirmation
   - **Button State Management**: Contextual enabling/disabling based on session state
   - **Flicker-Free Transitions**: Smooth card changes with proper state management
