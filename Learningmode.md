@@ -50,7 +50,6 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
 ### Styling & User Experience
 
 #### Responsive Design (`src/components/organisms/LearningMode/styles.ts`)
-- **Mobile-First Approach**: Optimized for various screen sizes
 - **Theme Integration**: Consistent with application-wide design system
 - **Interactive Elements**: Hover states, animations, and visual feedback
 - **Accessibility**: Proper focus management and semantic HTML structure
