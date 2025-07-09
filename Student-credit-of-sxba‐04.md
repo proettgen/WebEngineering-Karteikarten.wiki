@@ -5,7 +5,12 @@
 
 ### Contributions 
 * **Frontend Components**
-  *** Atoms *** 
+  ** app***
+  * analytics *
+  * learn*
+
+  ** components **
+  * analytics *
 
   * ErrorMessage
   * LoadingSpinner
