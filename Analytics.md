@@ -30,7 +30,7 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
 - **Purpose**: Advanced form component for editing and managing analytics data
 - **Functionality**:
   - Provides intuitive input fields for all analytics metrics
-  - Implements separate time input fields (hours, minutes, seconds) with live conversion
+  - Implements separate time input fields (hours, minutes, seconds)
   - Validates input ranges and prevents unrealistic values
   - Handles form state management with real-time field updates
   - Provides clear user feedback for save/cancel operations
