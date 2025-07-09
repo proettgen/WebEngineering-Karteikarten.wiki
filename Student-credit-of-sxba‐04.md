@@ -5,8 +5,8 @@
 
 ### Contributions 
 * **Frontend Components**
-  * ErrorMessage
-  * LoadingSpinner
+  *ErrorMessage
+  *LoadingSpinner
 
 * **Backend Features / Functionality**  
 
