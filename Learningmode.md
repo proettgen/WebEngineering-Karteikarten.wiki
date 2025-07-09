@@ -8,7 +8,7 @@ This documentation describes the implementation of the **Learning Mode** and **B
 
 ## Frontend
 
-The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizing **styled-components** for theming and responsive design. The main components for the learning system are:
+The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizing **styled-components** for theming and design. The main components for the learning system are:
 
 ### Core Learning Components
 
