@@ -49,7 +49,7 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
 
 ### Styling & User Experience
 
-#### Responsive Design (`src/components/organisms/LearningMode/styles.ts`)
+#### Design (`src/components/organisms/LearningMode/styles.ts`)
 - **Theme Integration**: Consistent with application-wide design system
 - **Interactive Elements**: Hover states, animations, and visual feedback
 - **Accessibility**: Proper focus management and semantic HTML structure
@@ -67,7 +67,7 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
 
 The backend is implemented with **Express.js** and **TypeScript**, providing a robust API for learning operations and progress tracking.
 
-### API Routes
+### API Routes (not made by my self)
 
 #### Card and Folder Routes (Integration)
 - **GET /api/folders/:id/cards**: Retrieve cards for learning session
@@ -75,7 +75,7 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **GET /api/cards**: Get all user cards with filtering and pagination
 - **POST /api/cards**: Create new cards for learning content
 
-### Controllers
+### Controllers (not made by my self)
 
 #### Card Controller (`src/controllers/cardController.ts`)
 - **Card Retrieval**: Fetches cards with learning metadata and folder association
