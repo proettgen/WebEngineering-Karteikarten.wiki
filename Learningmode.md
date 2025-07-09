@@ -2,7 +2,7 @@
 
 ## Overview
 
-This documentation describes the implementation of the **Learning Mode** and **Box-Based Learning System** feature, realized end-to-end across **frontend**, **backend**, and **database**. The feature enables users to study flashcards using a progressive box system with intelligent card sequencing, progress tracking, and performance-based difficulty progression. **Note: This system does NOT implement spaced repetition with time-based scheduling, but rather a box-based progression system with no repetition logic within sessions.** The documentation covers the architecture, main components, UI/UX design decisions, and the communication between frontend and backend, as well as the connection to the database.
+This documentation describes the implementation of the **Learning Mode** and **Box-Based Learning System** feature, realized end-to-end across **frontend**, **backend**, and **database**. The feature enables users to study flashcards using a progressive box system with intelligent card sequencing, progress tracking, and performance-based difficulty progression. The documentation covers the architecture, main components, UI/UX design decisions, and the communication between frontend and backend, as well as the connection to the database.
 
 ---
 
