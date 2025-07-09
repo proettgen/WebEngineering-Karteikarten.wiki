@@ -1,101 +1,151 @@
-# CRUD Operations for Cards and Folders
+# Documentation of Individual Contribution: CRUD Operations for Cards and Folders (End-to-End)
 
-## 1. Function Description
+## Overview
 
-I implemented the complete end-to-end CRUD operations (Create, Read, Update, Delete) for the entities **Card** (flashcard) and **Folder** in the flashcard project. This includes both backend and frontend, covering:
+This documentation describes the implementation of the CRUD (Create, Read, Update, Delete) operations for the **Card (flashcard)** and **Folder** entities, realized end-to-end across **frontend**, **backend**, and **database**. The feature enables users to create, view, update, and delete their own folders and cards, including hierarchical folder navigation and card management. The documentation covers the architecture, main components, and the communication between frontend and backend, as well as the connection to the database.
 
-- API routes and endpoints
-- Business logic
-- Data validation
-- Type definitions
-- Integration with the user interface
+---
 
-## 2. Integration into the Overall Project
+## Frontend
 
-The CRUD functionality for Cards and Folders is a **core part of the application**. It enables users to create, manage, search, and delete their own flashcards and folders.
+The frontend is implemented with **React (Next.js)** and **TypeScript**. The main components and services for folder and card management are:
 
-### Backend
+### Type Definitions
 
-- **Routes**:  
-  `src/routes/cardRoutes.ts`,  
-  `src/routes/folderRoutes.ts`
-  
-- **Controllers**:  
-  `src/controllers/cardController.ts`,  
-  `src/controllers/folderController.ts`
+- `src/database/cardTypes.ts`
+- `src/database/folderTypes.ts`
 
-- **Services**:  
-  `src/services/cardService.ts`,  
-  `src/services/folderService.ts`
+These files define the data structures for cards and folders, ensuring type safety and consistency with the backend.
 
-- **Types & Validation**:  
-  `src/types/cardTypes.ts`,  
-  `src/types/folderTypes.ts`,  
-  `src/validation/cardValidation.ts`,  
-  `src/validation/folderValidation.ts`
+### Service Layer
 
-### Frontend
+- `src/services/cardAndFolderService.ts`
 
-- **Types**:  
-  `src/database/cardTypes.ts`,  
-  `src/database/folderTypes.ts`
+Provides all API communication functions for CRUD operations on cards and folders (e.g., `getFolders`, `createFolder`, `getCards`, `createCardInFolder`, `updateCardInFolder`, `deleteCardInFolder`). These functions are used throughout the UI.
 
-- **Service**:  
-  `src/services/cardAndFolderService.ts`
+### UI Components
 
-These services are used by React components to display and edit data in the UI.
+- **FolderList**, **Folder**, **FolderForm**: Components for displaying folders, editing/creating folders, and navigating the folder hierarchy.
+- **CardList**, **Card**, **CardForm**: Components for displaying, editing, creating, and deleting cards within folders.
+- **CardManager**: The main orchestrator component that manages state, handles API calls, and coordinates folder/card operations and navigation.
+- **Aside**: Sidebar navigation for hierarchical folder structure, search, and sorting.
 
-## 3. Developed Code (Selection)
+### Frontend-Backend Communication
 
-### Backend
+- All CRUD operations are performed via **REST API** calls to the backend.
+- The frontend handles loading states, error notifications, and updates the UI in response to API results.
 
-- Implementation of REST API endpoints for Cards and Folders (routes, controllers, services)
-- Validation of user input with **Zod** schemas
-- **TypeScript** typing for data models and API responses
-- Ownership checks to ensure users can only modify their own data
+---
 
-### Frontend
+## Backend
 
-- TypeScript type definitions for Cards and Folders
-- Service methods for API communication (e.g., `getCards`, `createFolder`, `updateCardInFolder`)
-- Passing data to UI components
+The backend is implemented with **Express.js** and **TypeScript**. The main components are:
 
-## 4. Ideas and Functionality
+### Routes
 
-### Separation of Concerns
+- `src/routes/cardRoutes.ts`
+- `src/routes/folderRoutes.ts`
 
-- Logic is separated into:
-  - Controllers (HTTP request/response handling)
-  - Services (business logic)
-  - Types
-  - Validation schemas
+Define all REST API endpoints for card and folder operations, including filtering, sorting, and pagination.
+
+### Controllers
+
+- `src/controllers/cardController.ts`
+- `src/controllers/folderController.ts`
+
+Handle HTTP requests, validate input, call the service layer, and format responses.
+
+### Services
+
+- `src/services/cardService.ts`
+- `src/services/folderService.ts`
+
+Implement business logic for CRUD operations, including ownership checks, hierarchical folder management, and card filtering.
+
+### Types & Validation
+
+- `src/types/cardTypes.ts`
+- `src/types/folderTypes.ts`
+- `src/validation/cardValidation.ts`
+- `src/validation/folderValidation.ts`
+
+Use **Zod** schemas for runtime validation and TypeScript for static typing, ensuring data integrity and clear error messages.
 
 ### Security
 
-- Ownership checks ensure users can only access or modify their own Cards and Folders.
+- All endpoints are protected by **authentication middleware**.
+- Ownership checks ensure users can only access and modify **their own folders and cards**.
 
-### Flexible Filtering & Pagination
+---
 
-- Endpoints support **filtering**, **sorting**, and **pagination** for efficient and user-friendly data handling.
+## Database Integration
 
-### Frontend Integration
+The backend uses a **relational database** (e.g., PostgreSQL) accessed via an **ORM (Drizzle)**.
 
-- Frontend services are designed for seamless integration with React components.
+- Folders and Cards are stored in **separate tables**, with folders supporting **hierarchical (parent-child)** relationships.
+- All CRUD operations interact with the database through the **service layer**, ensuring validation and ownership checks before any data is changed.
+- **Timestamps** and **user IDs** are managed automatically for auditing and security.
 
-## 5. Key Decisions
+---
 
-### Zod for Validation
+## Backend Functions (API Endpoints)
 
-- **Zod** was chosen for consistent and type-safe validation of user input.
+### Folder Endpoints
 
-### TypeScript for End-to-End Typing
+- `GET /folders`: List all folders for the authenticated user (supports pagination, sorting, and search).
+- `POST /folders`: Create a new folder (root or subfolder).
+- `GET /folders/:id`: Get a specific folder by ID (ownership enforced).
+- `PUT /folders/:id`: Update folder name or parent (move/rename).
+- `DELETE /folders/:id`: Delete a folder (and all its cards/subfolders).
 
-- Consistent **type safety** across backend and frontend improves maintainability and reduces runtime errors.
+### Card Endpoints
 
-### REST API Design
+- `GET /cards`: List all cards for the authenticated user (supports filtering by folder, tags, title, sorting, and pagination).
+- `POST /cards`: Create a new card in a folder.
+- `GET /cards/:id`: Get a specific card by ID (ownership enforced).
+- `PUT /cards/:id`: Update a card’s content, tags, or learning level.
+- `DELETE /cards/:id`: Delete a card.
 
-- The API adheres to **REST principles** and is designed to be **easily extendable** for future features such as nested resources or more advanced filters.
+### Folder-Context Card Endpoints
 
-## 6. Conclusion
+- `GET /folders/:id/cards`: List all cards in a specific folder.
+- `POST /folders/:id/cards`: Create a card directly in a folder.
+- `PUT /folders/:id/cards/:cardId`: Update a card within a folder.
+- `DELETE /folders/:id/cards/:cardId`: Delete a card from a folder.
 
-By implementing the CRUD operations for Cards and Folders, I realized a **central functionality** of the project that is **robust, secure, and user-friendly** on both the backend and frontend. The clean separation of layers and consistent typing ensure **maintainability** and **extensibility** of the codebase.
+---
+
+## Key Design Decisions & Functionality
+
+### Separation of Concerns
+
+- Controllers handle **HTTP logic**
+- Services handle **business logic**
+- Validation/types are **centralized** for maintainability
+
+### Type Safety
+
+- TypeScript is used throughout the stack
+- Types are kept in sync between frontend and backend
+
+### Validation
+
+- **Zod schemas** provide robust runtime validation and clear error messages for all user input
+
+### Security
+
+- All operations are protected by **authentication and ownership checks**, ensuring users can only access their own data
+
+### User Experience
+
+- The frontend provides **instant feedback** for all actions, including loading states and error/success notifications
+
+### Extensibility
+
+- The architecture supports easy addition of new features (e.g., **nested folders**, **advanced search**, **card statistics**)
+
+---
+
+## Summary
+
+This feature demonstrates a **complete, secure, and user-friendly** implementation of CRUD operations for **Cards and Folders**, covering all layers from frontend UI to backend logic and database integration. All code was written and integrated by **myself**, following best practices for **security**, **maintainability**, and **user experience**.
