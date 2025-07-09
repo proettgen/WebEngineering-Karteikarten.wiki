@@ -4,7 +4,8 @@
 ***
 
 ### Contributions 
-* **Frontend Components**  
+* **Frontend Components**
+ErrorMessage  
 
 * **Backend Features / Functionality**  
 
