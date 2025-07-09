@@ -98,7 +98,7 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **Type Safety**: Ensures data consistency between frontend and backend
 - **Error Messages**: Clear, user-friendly validation error responses
 
-#### Card Types (not made by my self) (`src/types/cardTypes.ts`)
+#### Card Types (`src/types/cardTypes.ts`)
 - **Card Learning State**: Tracks individual card progress and difficulty
 - **API Request/Response Types**: Type-safe API communication interfaces
 - **Validation Schemas**: Runtime type checking and validation rules
