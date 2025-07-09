@@ -5,17 +5,20 @@
 
 ### Contributions 
 * **Frontend Components**
-    **app
-    * analytics 
-    * learn
+  **app
+  * analytics 
+  * learn
 
   ** components 
   * AnalyticsMetric 
   * ErrorMessage 
-  * analytics 
-
-  * ErrorMessage
   * LoadingSpinner
+  * Timer
+  * AnalyticsForm
+  * BoxSelection
+  * FolderSelection
+  * SuspenseWrapper
+
 
 * **Backend Features / Functionality**  
 
