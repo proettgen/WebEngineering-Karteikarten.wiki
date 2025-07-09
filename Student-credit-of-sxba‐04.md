@@ -33,6 +33,14 @@
 
 
 * **Backend Features / Functionality**  
+  * addAnalyticsTable (scripts/)
+  * analyticsController
+  * analyticsRoutes
+  * analyticsService
+  * analyticsTypes
+  * analyticsValidation
+  * analyticsService.test
+
 
 * **Other Contributions**  
   * Figma mockups
