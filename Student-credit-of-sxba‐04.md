@@ -6,6 +6,7 @@
 ### Contributions 
 * **Frontend Components**
   * ErrorMessage
+  * LoadingSpinner
 
 * **Backend Features / Functionality**  
 
