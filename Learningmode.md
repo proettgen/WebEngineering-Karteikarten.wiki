@@ -83,7 +83,7 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **Progress Management**: Updates card learning levels through folder-specific endpoints
 - **Error Handling**: Comprehensive error responses with meaningful messages
 
-### Services
+### Services (not made by my self)
 
 #### Card Service (`src/services/cardService.ts`)
 - **Business Logic**: Core box-based learning algorithms and card progression logic
@@ -91,14 +91,14 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **Box Progression**: Manages card movement between boxes based on user performance (immediate progression, no time-based scheduling)
 - **Folder Integration**: Manages card-folder relationships for learning sessions
 
-### Validation & Types
+### Validation & Types (not made by my self)
 
 #### Card Validation (`src/validation/cardValidation.ts`)
 - **Zod Schemas**: Runtime validation for all learning-related API requests
 - **Type Safety**: Ensures data consistency between frontend and backend
 - **Error Messages**: Clear, user-friendly validation error responses
 
-#### Card Types (`src/types/cardTypes.ts`)
+#### Card Types (not made by my self) (`src/types/cardTypes.ts`)
 - **Card Learning State**: Tracks individual card progress and difficulty
 - **API Request/Response Types**: Type-safe API communication interfaces
 - **Validation Schemas**: Runtime type checking and validation rules
@@ -122,8 +122,6 @@ The learning system uses a **relational database** (PostgreSQL) accessed via **D
 - **Learning Levels**: Progressive difficulty system (0=new, 1-3=learning, 4=mastered)
 
 ---
-
-## Key Learning Features
 
 ## Key Learning Features
 
