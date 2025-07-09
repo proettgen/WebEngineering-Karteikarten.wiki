@@ -5,11 +5,8 @@
 
 ### Contributions 
 * **Frontend Components**
-  **app
-  * analytics 
-  * learn
-
-  ** components 
+  * analytics (app/)
+  * learn (app/)
   * AnalyticsMetric 
   * ErrorMessage 
   * LoadingSpinner
@@ -18,6 +15,21 @@
   * BoxSelection
   * FolderSelection
   * SuspenseWrapper
+  * AnalyticsDisplay
+  * LearningMode
+  * LearningModeManager
+  * StyledComponents (components/shared)
+  * AnalyticsTemplate
+  * LearningModeTemplate
+  * analyticsTypes (database/)
+  * types (hooks/)
+  * useAnalytics (hooks/)
+  * useAnalyticsTracking (hooks/)
+  * useAuthRedirect (hooks/)
+  * useEnhancedError (hooks/)
+  * useLearningMode (hooks/)
+  * analyticsService (services/)
+  * lazyImports (utils/)
 
 
 * **Backend Features / Functionality**  
