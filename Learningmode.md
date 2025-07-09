@@ -67,7 +67,7 @@ The frontend is implemented with **React (Next.js)** and **TypeScript**, utilizi
 
 The backend is implemented with **Express.js** and **TypeScript**, providing a robust API for learning operations and progress tracking.
 
-### API Routes (not made by my self)
+### API Routes (not writtenby my self)
 
 #### Card and Folder Routes (Integration)
 - **GET /api/folders/:id/cards**: Retrieve cards for learning session
@@ -75,7 +75,7 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **GET /api/cards**: Get all user cards with filtering and pagination
 - **POST /api/cards**: Create new cards for learning content
 
-### Controllers (not made by my self)
+### Controllers (not written by my self)
 
 #### Card Controller (`src/controllers/cardController.ts`)
 - **Card Retrieval**: Fetches cards with learning metadata and folder association
@@ -83,7 +83,7 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **Progress Management**: Updates card learning levels through folder-specific endpoints
 - **Error Handling**: Comprehensive error responses with meaningful messages
 
-### Services (not made by my self)
+### Services (not written by my self)
 
 #### Card Service (`src/services/cardService.ts`)
 - **Business Logic**: Core box-based learning algorithms and card progression logic
@@ -91,7 +91,7 @@ The backend is implemented with **Express.js** and **TypeScript**, providing a r
 - **Box Progression**: Manages card movement between boxes based on user performance (immediate progression, no time-based scheduling)
 - **Folder Integration**: Manages card-folder relationships for learning sessions
 
-### Validation & Types (not made by my self)
+### Validation & Types (not written by my self)
 
 #### Card Validation (`src/validation/cardValidation.ts`)
 - **Zod Schemas**: Runtime validation for all learning-related API requests
@@ -130,10 +130,8 @@ The learning system uses a **relational database** (PostgreSQL) accessed via **D
 - **Immediate Feedback**: Cards move to next box on correct answer, stay/move back on incorrect
 - **Mastery Tracking**: Box 4 represents mastered cards (invisible to user)
 - **Session-Based Learning**: Complete focus on one box at a time for optimal concentration
-- **No Repetition Logic**: Cards appear only once per session, ensuring focused practice without repetition
 
 ### Smart Card Selection
-- **No Repetition Logic**: Ensures each card appears only once per session
 - **Box-Specific Sessions**: Users learn from one difficulty level (box) at a time
 - **Session Completion**: Clear end point when all cards in a box are completed
 - **Random Selection**: Cards are selected randomly within each session to prevent predictable patterns
@@ -141,8 +139,6 @@ The learning system uses a **relational database** (PostgreSQL) accessed via **D
 ### User Experience Optimizations
 - **Instant Feedback**: Immediate visual feedback for all user actions
 - **Progress Indicators**: Clear session progress and completion status
-- **Responsive Design**: Optimized for desktop, tablet, and mobile devices
-- **Accessibility**: Screen reader support and keyboard navigation
 
 ---
 
@@ -191,6 +187,6 @@ The learning system uses a **relational database** (PostgreSQL) accessed via **D
 
 ## Summary
 
-This feature demonstrates a **complete, intelligent, and user-friendly** implementation of a **box-based learning system**, covering all layers from sophisticated frontend UI with smooth animations to robust backend logic and comprehensive database integration. The implementation includes advanced features like **smart card selection**, **optimistic UI updates**, **comprehensive progress tracking**, and **responsive design**. **Important Note: This system implements a box-based progression model WITHOUT spaced repetition scheduling - cards progress immediately between boxes based on performance, with no time-based review intervals.** All code was written and integrated by **myself**, following best practices for **performance**, **accessibility**, **maintainability**, and **user experience** in modern web development.
+This feature demonstrates a **complete, intelligent, and user-friendly** implementation of a **box-based learning system**, covering all layers from sophisticated frontend UI with smooth animations to robust backend logic and comprehensive database integration. The implementation includes advanced features like **smart card selection**, **optimistic UI updates** and **comprehensive progress tracking**. ** All code was written and integrated by **myself**, following best practices for **performance**, **accessibility**, **maintainability**, and **user experience** in modern web development.
 
 The learning system successfully combines proven box-based educational methodologies with modern web technologies to create an engaging and effective learning experience that adapts to individual user progress through immediate performance-based box progression.
