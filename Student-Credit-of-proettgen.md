@@ -28,6 +28,7 @@
   * Drizzle integration
   * All auth-related features
   * Auth middleware
+  * Auth tests
 
 * **Other Contributions**  
   * Set up a GitHub repository and GitHub Pages
